@@ -1,0 +1,6 @@
+{
+  "name": "Driftwood Coastal Cafe",
+  "description": "Beachside artisan cafe & espresso bar with seaside order pickup, coastal brews, and bakery treats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

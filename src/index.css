@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FDF8F1;
+    color: #4A3728;
+  }
+
+  h1, h2, h3, .font-serif-heading, .font-editorial {
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-sans-editorial {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+}
+
+/* Custom smooth scrollbar with editorial sand tones */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F9F3EA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D9C5B2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B89F88;
+}
